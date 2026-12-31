@@ -2,12 +2,12 @@
 
 <p align="center">
   <a href="https://github.com/AstraStudiosPvt/Pic-Finder-Pro/releases/latest">
-    <img src="https://img.shields.io/badge/Download%20Latest%20Version-v4.2.0-38BDF8?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Version" />
+    <img src="https://img.shields.io/badge/Download%20Latest%20Version-v4.2.1-38BDF8?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Version" />
   </a>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/AstraStudiosPvt/Pic-Finder-Pro/releases/latest">➡️ Download Latest Version (PicFinder Pro v4.2.0 APK)</a></strong>
+  <strong><a href="https://github.com/AstraStudiosPvt/Pic-Finder-Pro/releases/latest">➡️ Download Latest Version (PicFinder Pro v4.2.1 APK)</a></strong>
 </p>
 
 ---
@@ -23,12 +23,12 @@
 | Detail | Value |
 | :--- | :--- |
 | **App Name** | PicFinder Pro |
-| **Latest Version** | `v4.2.0` (`versionCode 279`) |
+| **Latest Version** | `v4.2.1` (`versionCode 280`) |
 | **Package ID** | `com.picfinder.pro` |
 | **Platform** | Android `7.0+` (API 24 – API 37) |
 | **APK Size** | `~10.3 MB` (`10,768,384` bytes) |
 | **Developer / Brand** | Astra Studios |
-| **APK SHA-256** | `bd97413397610ac0503ee120d112bc0e38b439705c780fa9268602af59fa5daf` |
+| **APK SHA-256** | `4b11ab7e82dab67f591f1642ac73b3f44f6bc8c603293492b19a1a82cdfda985` |
 
 ---
 
@@ -44,18 +44,15 @@
 
 ---
 
-## What's New in `v4.2.0`
+## What's New in `v4.2.1`
 
-- **Removed Bottom Floating Bar** — Bottom of the screen is now 100% clean and empty
-- **Custom Background Wallpaper Engine** — Top-right Crystal White **`Wallpaper`** button + Settings row with Gallery photo picker, live Android 12+ `RenderEffect` blur (`Clear` / `Soft Frost` / `Deep Blur`), tint controls, and Reset
-- **True See-Through White Liquid Glass** — Rebuilt `ColorScheme`, Home `62dp` search pill, white vector search icon, History card, open Navigation Drawer, Settings cards, and all studio dialogs with translucent crystal white glass so your wallpaper shines right through
-- **ImageFinder Pro Drawer Banner (Left-Aligned)** — Replaced the 3-line Navigation Drawer header with your custom rounded **ImageFinder Pro** banner aligned to the left
-- **Bright Pearl-Aurora Default Backdrop** — Luminous drifting white-cyan, sapphire, aqua, and violet waves showcase crystal glass refraction even before adding a custom wallpaper
+- **Fixed In-App Auto-Installer (`FileProvider`)** — Resolved the `No static method getUriForFile` crash after update download so every future release launches Android's installer automatically right after SHA-256 verification
+- Includes all **v4.2.0** upgrades: **Crystal White See-Through Liquid Glass**, **Custom Gallery Wallpaper Studio** (with live Android 12+ blur), left-aligned **ImageFinder Pro** drawer banner, and clean empty bottom (no floating dock)
 
 ---
 
 ## How to Install
 
 1. Tap **[Download Latest Version](https://github.com/AstraStudiosPvt/Pic-Finder-Pro/releases/latest)** above.
-2. Download **`PicFinder_Pro_v4.2.0.apk`**.
+2. Download **`PicFinder_Pro_v4.2.1.apk`**.
 3. Open the APK (installs directly over `v4.1.0` keeping your local history, Vault & data; allow *Install from this source* if prompted).
